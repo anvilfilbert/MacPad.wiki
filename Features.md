@@ -1,0 +1,34 @@
+# Features
+
+## Editing
+
+- plain-text editing
+- native undo, redo, cut, copy, paste, delete, and select all
+- find, find next, find previous, replace, and replace all
+- go to line
+- insert current time/date
+- word wrap toggle
+- font chooser
+- zoom controls
+
+## Files
+
+- new, open, save, save as, and print
+- text-file opening only
+- 25 MB file-size guard before loading
+- UTF-8 saving
+- Windows, Unix, and classic Mac line-ending detection and preservation
+
+## Windows and Tabs
+
+- multiple windows
+- multiple tabs per window
+- separate tab groups per window
+- restored saved-file tabs and editor UI state
+
+## Privacy-Aware Session Restore
+
+MacPad restores window/tab metadata and saved-file tabs, but it does not store document text in preferences.
+
+Use **File > Clear Session Data** to remove saved session metadata.
+
