@@ -37,7 +37,7 @@ Changes should be controlled and reviewed before they become part of the project
 - cloud sync
 - account systems
 
-Those ideas are better suited to [MacPad Pro](https://github.com/anvilfilbert/MacPadPro).
+Those ideas are outside MacPad's focused plain-text scope.
 
 ## Local Build
 
@@ -50,4 +50,3 @@ The app bundle is created at:
 ```text
 build/MacPad.app
 ```
-

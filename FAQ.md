@@ -16,11 +16,10 @@ Use **File > Clear Session Data**.
 
 MacPad is locally signed but not Apple-notarized. Releases include SHA-256 checksum files so downloads can be verified. Apple notarization may be added later if Developer ID signing becomes part of the release process.
 
-## Where should extension or theme ideas go?
+## Are extensions or themes planned?
 
-Use [MacPad Pro](https://github.com/anvilfilbert/MacPadPro) for extension, theme, language-aware, Markdown, or plugin-oriented ideas.
+No. Extension, theme, language-aware, Markdown, and plugin-oriented features are outside MacPad's focused plain-text scope.
 
 ## Where should I report a security issue?
 
 Do not open a public issue for security reports. Use GitHub private vulnerability reporting when available, or contact the project owner through GitHub.
-

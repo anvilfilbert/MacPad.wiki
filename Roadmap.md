@@ -28,6 +28,3 @@ MacPad's roadmap is intentionally conservative.
 - Markdown rendering
 - document browser/project model
 - network features
-
-Experimental extension-oriented ideas belong in [MacPad Pro](https://github.com/anvilfilbert/MacPadPro).
-

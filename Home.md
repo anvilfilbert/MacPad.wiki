@@ -28,7 +28,7 @@ MacPad should stay close to the Notepad-style idea:
 - multiple windows and tabs
 - session metadata restore without storing document text
 
-Feature ideas that add extensions, themes, language-aware editing, command plugins, Markdown workflows, or project-level behavior probably belong in [MacPad Pro](https://github.com/anvilfilbert/MacPadPro) instead.
+Extensions, themes, language-aware editing, command plugins, Markdown workflows, and project-level behavior are outside MacPad's focused scope.
 
 ## Community
 
@@ -37,4 +37,3 @@ Feature ideas that add extensions, themes, language-aware editing, command plugi
 - Use pull requests for focused code or documentation changes.
 
 The wiki is maintained as curated project documentation. Proposed wiki changes should go through Issues, Discussions, or pull requests first so changes can be reviewed before they become public documentation.
-
