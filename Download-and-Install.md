@@ -8,26 +8,26 @@ Get the latest release from:
 
 Download:
 
-- `MacPad-1.0.7-macOS-universal.zip`
-- `MacPad-1.0.7-macOS-universal.zip.sha256`
+- `MacPad-macOS-universal.zip`
+- `MacPad-macOS-universal.zip.sha256`
 
 ## Verify the Download
 
 From the folder containing both files:
 
 ```sh
-shasum -a 256 -c MacPad-1.0.7-macOS-universal.zip.sha256
+shasum -a 256 -c MacPad-macOS-universal.zip.sha256
 ```
 
 Expected result:
 
 ```text
-MacPad-1.0.7-macOS-universal.zip: OK
+MacPad-macOS-universal.zip: OK
 ```
 
 ## Install
 
-1. Unzip `MacPad-1.0.7-macOS-universal.zip`.
+1. Unzip `MacPad-macOS-universal.zip`.
 2. Drag `MacPad.app` into Applications.
 3. Open MacPad.
 
@@ -37,4 +37,3 @@ If macOS warns that the app is from an unidentified developer, right-click `MacP
 
 - macOS 14 or newer
 - Apple Silicon or Intel Mac
-
