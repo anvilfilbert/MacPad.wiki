@@ -13,9 +13,9 @@ MacPad's roadmap is intentionally conservative.
 ## Good Future Candidates
 
 - smaller accessibility improvements
-- clearer error messages for file loading
-- minor keyboard shortcut refinements
-- stronger release verification notes
+- native Open Recent support
+- optional preferred-font persistence
+- stronger VoiceOver labels and keyboard navigation
 - small status bar polish
 - user-reported bug fixes
 

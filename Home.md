@@ -10,11 +10,9 @@ MacPad is a small native macOS plain-text editor modeled after Windows Notepad. 
 - [Roadmap](Roadmap)
 - [FAQ](FAQ)
 
-## Current Release
+## Latest Release
 
-Latest release: [MacPad 1.0.9](https://github.com/anvilfilbert/MacPad/releases/latest)
-
-MacPad 1.0.9 improves file safety and encoding preservation, fixes command and window routing, prevents duplicate file windows, and adds automated tests plus release provenance.
+The [latest release page](https://github.com/anvilfilbert/MacPad/releases/latest) always contains the current version, download, checksum, and release notes.
 
 ## What Belongs in MacPad
 
@@ -26,7 +24,7 @@ MacPad should stay close to the Notepad-style idea:
 - basic file operations
 - find and replace
 - multiple windows and tabs
-- session metadata restore without storing document text
+- window and tab metadata restore without storing document text
 
 Extensions, themes, language-aware editing, command plugins, Markdown workflows, and project-level behavior are outside MacPad's focused scope.
 

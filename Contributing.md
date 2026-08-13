@@ -1,6 +1,6 @@
 # Contributing
 
-MacPad welcomes small, focused contributions that preserve the app's Notepad-like scope.
+MacPad welcomes small, focused contributions that preserve the app's Notepad-like scope. The repository's [`CONTRIBUTING.md`](https://github.com/anvilfilbert/MacPad/blob/main/CONTRIBUTING.md) is the canonical contribution guide.
 
 ## Contribution Channels
 
@@ -14,7 +14,7 @@ Changes should be controlled and reviewed before they become part of the project
 
 - Keep pull requests focused on one behavior or documentation topic.
 - Explain why the change belongs in the lightweight MacPad app.
-- Run the local build before submitting code changes.
+- Run the public-repository check, automated tests, and local build before submitting code changes.
 - Avoid private notes, local machine paths, screenshots with personal data, credentials, or generated build output.
 - Wiki updates should be proposed through an Issue, Discussion, or pull request first.
 
@@ -39,14 +39,4 @@ Changes should be controlled and reviewed before they become part of the project
 
 Those ideas are outside MacPad's focused plain-text scope.
 
-## Local Build
-
-```sh
-./scripts/build-app.sh
-```
-
-The app bundle is created at:
-
-```text
-build/MacPad.app
-```
+Use the commands and pull-request requirements in the canonical contribution guide so this page does not duplicate changing build instructions.

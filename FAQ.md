@@ -22,4 +22,4 @@ No. Extension, theme, language-aware, Markdown, and plugin-oriented features are
 
 ## Where should I report a security issue?
 
-Do not open a public issue for security reports. Use GitHub private vulnerability reporting when available, or contact the project owner through GitHub.
+Do not open a public issue for security reports. Use [GitHub private vulnerability reporting](https://github.com/anvilfilbert/MacPad/security/advisories/new).
