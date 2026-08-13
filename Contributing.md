@@ -2,6 +2,8 @@
 
 MacPad welcomes small, focused contributions that preserve the app's Notepad-like scope. The repository's [`CONTRIBUTING.md`](https://github.com/anvilfilbert/MacPad/blob/main/CONTRIBUTING.md) is the canonical contribution guide.
 
+Known product work is normally implemented by the maintainers. Issues explicitly labeled [`help wanted`](https://github.com/anvilfilbert/MacPad/labels/help%20wanted) or [`good first issue`](https://github.com/anvilfilbert/MacPad/labels/good%20first%20issue) are available for community implementation. Discuss other proposals before writing code so work is not duplicated.
+
 ## Contribution Channels
 
 - Bugs: open an [Issue](https://github.com/anvilfilbert/MacPad/issues/new/choose).

@@ -13,11 +13,14 @@ MacPad's roadmap is intentionally conservative.
 ## Good Future Candidates
 
 - smaller accessibility improvements
-- native Open Recent support
-- optional preferred-font persistence
-- stronger VoiceOver labels and keyboard navigation
 - small status bar polish
 - user-reported bug fixes
+
+## Completed in 1.2.0
+
+- native Open Recent support
+- app-wide preferred-font persistence
+- stronger VoiceOver labels and keyboard navigation
 
 ## Out of Scope for MacPad
 

@@ -9,12 +9,13 @@
 - go to line
 - insert current time/date
 - word wrap toggle
-- font chooser
+- app-wide font chooser that remembers the selected font and size
 - zoom controls
+- VoiceOver labels and predictable keyboard focus order
 
 ## Files
 
-- new, open, save, save as, and print
+- new, open, Open Recent, save, save as, and print
 - text-file opening only
 - 25 MB file-size guard before loading
 - UTF-8, UTF-8 BOM, UTF-16 LE/BE, Windows-1252, and ISO-8859-1 file support
@@ -33,3 +34,5 @@
 MacPad restores window/tab metadata and saved-file tabs, but it does not store document text in preferences.
 
 Use **File > Clear Session Data** to remove saved session metadata.
+
+The native **File > Open Recent > Clear Menu** command separately removes recent-file entries.

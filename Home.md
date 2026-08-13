@@ -22,7 +22,10 @@ MacPad should stay close to the Notepad-style idea:
 - fast startup
 - small native macOS app
 - basic file operations
+- native Open Recent
 - find and replace
+- persistent editor font preference
+- VoiceOver and keyboard navigation support
 - multiple windows and tabs
 - window and tab metadata restore without storing document text
 

@@ -12,6 +12,10 @@ No. Current MacPad session restore stores window/tab metadata and saved-file pat
 
 Use **File > Clear Session Data**.
 
+## Does Open Recent store file contents?
+
+No. macOS stores only recent-file locations for the native **File > Open Recent** menu. Use **File > Open Recent > Clear Menu** to remove those entries.
+
 ## Why is MacPad not notarized?
 
 MacPad is locally signed but not Apple-notarized. Releases include SHA-256 checksum files so downloads can be verified. Apple notarization may be added later if Developer ID signing becomes part of the release process.
