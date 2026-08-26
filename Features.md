@@ -17,10 +17,11 @@
 
 - new, open, Open Recent, save, save as, and print
 - text-file opening only
-- 25 MB file-size guard before loading
+- 25 MiB file-size guards before loading and saving
 - UTF-8, UTF-8 BOM, UTF-16 LE/BE, Windows-1252, and ISO-8859-1 file support
 - selectable Save As encoding for lossless conversion
-- Windows, Unix, and classic Mac line-ending detection and preservation
+- Windows, Unix, classic Mac, and mixed line-ending detection and preservation
+- stale-file protection with macOS-coordinated saves
 
 ## Windows and Tabs
 
@@ -28,6 +29,11 @@
 - multiple tabs per window
 - separate tab groups per window
 - restored window positions, selected tabs, saved-file tabs, and editor UI state
+- bounded session restore that retains recently active windows and tabs
+
+## Menu Bar
+
+Use **View > Show MacPad in Menu Bar** to add an optional one-click launcher. The setting is off by default and does not remove MacPad from the Dock. Clicking the menu-bar icon opens a new empty window.
 
 ## Privacy-Aware Session Restore
 
