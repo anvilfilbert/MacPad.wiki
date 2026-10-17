@@ -12,6 +12,7 @@
 - app-wide font chooser that remembers the selected font and size
 - zoom controls
 - VoiceOver labels and predictable keyboard focus order
+- English and German native interface
 
 ## Files
 
@@ -28,17 +29,19 @@
 - multiple windows
 - multiple tabs per window
 - separate tab groups per window
-- restored window positions, selected tabs, saved-file tabs, and editor UI state
-- bounded session restore that retains recently active windows and tabs
+- New Document (`Command-N`) uses the active tab group when one exists
+- New Tab (`Command-T`) and separate New Window commands
+- one new blank document on normal launch, without automatic session restoration
 
 ## Menu Bar
 
 Use **View > Show MacPad in Menu Bar** to add an optional one-click launcher. The setting is off by default and does not remove MacPad from the Dock. Clicking the menu-bar icon opens a new empty window.
 
-## Privacy-Aware Session Restore
+## Explicit Saves and Open Recent
 
-MacPad restores window/tab metadata and saved-file tabs, but it does not store document text in preferences.
+MacPad saves document content when you choose Save or Save As. It does not restore
+previous windows, tabs or unsaved text on relaunch; save your work before quitting.
+Saved files can be reopened through **File > Open Recent**.
 
-Use **File > Clear Session Data** to remove saved session metadata.
-
-The native **File > Open Recent > Clear Menu** command separately removes recent-file entries.
+The **File > Open Recent > Clear Menu** command removes recent-file entries,
+not the files themselves. MacPad does not provide its own cloud synchronization.

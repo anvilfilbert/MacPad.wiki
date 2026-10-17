@@ -16,11 +16,17 @@ MacPad's roadmap is intentionally conservative.
 - small status bar polish
 - user-reported bug fixes
 
-## Completed in 1.2.0
+## Current Release: 1.4.0
 
-- native Open Recent support
-- app-wide preferred-font persistence
-- stronger VoiceOver labels and keyboard navigation
+The signed, notarized universal DMG is released, with English/German interface,
+explicit-save behavior and a blank document on normal launch. See
+[Download and Install](Download-and-Install) and the
+[release notes](https://github.com/anvilfilbert/MacPad/releases/tag/v1.4.0).
+
+The Mac App Store distribution path is discontinued. MacPad Mobile remains
+independent. The repository's [ROADMAP.md](https://github.com/anvilfilbert/MacPad/blob/main/ROADMAP.md)
+is the canonical implementation and acceptance roadmap; historical changes
+are in [CHANGELOG.md](https://github.com/anvilfilbert/MacPad/blob/main/CHANGELOG.md).
 
 ## Out of Scope for MacPad
 
